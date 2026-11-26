@@ -1,1 +1,1 @@
-# egy-smart-releases
+# Releases
